@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git Tree View</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="left">
+      <section id="tree-pane">
+        <h2>Tree <label class="filter"><input id="git-only" type="checkbox" checked> 仅 git</label></h2>
+        <div id="tree-path" class="path"></div>
+        <input id="tree-search" type="search" placeholder="在选中目录下搜索" autocomplete="off">
+        <div id="tree"></div>
+      </section>
+      <section id="diff-pane">
+        <h2>Git Diff <span id="diff-repo" class="muted"></span></h2>
+        <div id="diff"></div>
+      </section>
+    </aside>
+    <main id="main">
+      <div id="toolbar">
+        <span id="current" class="muted"></span>
+        <button id="new-tab" type="button">新标签打开</button>
+      </div>
+      <div id="doc"></div>
+    </main>
+  </div>
+  <script src="/vendor/mermaid.min.js"></script>
+  <script src="/vendor/purify.min.js"></script>
+  <script src="/vendor/marked.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
